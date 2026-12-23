@@ -51,7 +51,7 @@ src/
     facts.ts            what we say about a plugin
     finder.ts           the filter and sort rules
     search.ts           what Pagefind indexes for a plugin
-  scripts/              what runs in the browser: search
+  scripts/              what runs in the browser: search and filters
   styles/global.css     the one global stylesheet
   brand/                made by scripts/brand.py
 integrations/pagefind.ts  builds the search index after the pages
