@@ -1,4 +1,5 @@
-// Pagefind in the browser, for the home page's finder: its script, WebAssembly and index metadata, and ids.json, which
+// Pagefind in the browser, shared by the home page's finder and the header
+// search: its script, WebAssembly and index metadata, and ids.json, which
 // maps its result ids to plugin names (integrations/pagefind.ts). Loaded on
 // first need, once per page.
 import { href } from "../lib/paths";
