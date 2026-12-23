@@ -8,8 +8,10 @@ where it will live:
   `https://napari.org`).
 
 `.github/workflows/pages.yml` builds the site and puts it on the `gh-pages`
-branch, which GitHub Pages serves. It runs on every push to `main`. Each deploy
-replaces the branch with a single commit, so it doesn't grow.
+branch, which GitHub Pages serves. It runs on every push to `main`, and every four
+hours to pick up new plugins and releases, half an hour after plugin-api starts its
+own update. GitHub may start a scheduled run late, or skip one. Each deploy replaces
+the branch with a single commit, so it doesn't grow.
 
 ## Pull request previews
 
