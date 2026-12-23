@@ -43,6 +43,7 @@ with `pixi run browsers`; CI uses the runner's Chrome.
 
 - **Accessibility:** axe (WCAG 2.2 A and AA, and axe's best practices), in light
   and dark mode, wide and on a phone.
+- **Plugin pages:** a few, picked from the build for their different cases.
 - **Home page:** axe looks at the first 24 rows. They all come from one template,
   and scanning every row took 15 s a scan.
 - **Behaviour:** what people click and type works, and no page has a script error.
