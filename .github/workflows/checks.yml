@@ -1,6 +1,6 @@
 name: Checks
 
-# Lints, type-checks and builds the hub.
+# Lints, type-checks and builds the hub, then checks the build.
 # docs/checks.md says what each does and how to run it locally.
 # A pull request's build is made for its preview address and kept as an
 # artifact, which preview.yml publishes.
@@ -44,6 +44,10 @@ jobs:
         run: pixi run check
       - name: Build
         run: pixi run build
+      - name: Accessibility (axe) and behaviour
+        run: pixi run check-pages
+        env:
+          CHECK_PAGES_CHANNEL: chrome # the runner's
       # For preview.yml, which can't see the pull request's number.
       - name: Note the pull request's number
         if: github.event_name == 'pull_request'
